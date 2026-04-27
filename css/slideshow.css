@@ -1,0 +1,30 @@
+/* Fix RTL issues for slider */
+.home-slider {
+    direction: ltr !important;
+}
+
+.owl-carousel.home-slider .slider-item.slideshow1 {
+    background-image: url(../images/bg_1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: block;
+    position: relative;
+    direction: ltr !important;
+}
+
+.owl-carousel.home-slider .slider-item.slideshow2 {
+    background-image: url(../images/bg_2.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: block;
+    position: relative;
+    direction: ltr !important;
+}
+
+/* Fix text alignment in slider */
+.owl-carousel.home-slider .slider-text {
+    direction: rtl !important;
+    text-align: center !important;
+}
