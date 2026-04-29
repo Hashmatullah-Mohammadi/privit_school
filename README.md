@@ -6,4 +6,4 @@
 
 home section
 
-(!('screenshots/home.png))
+![home](screenshots/home.png)
