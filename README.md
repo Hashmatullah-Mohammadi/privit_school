@@ -1,2 +1,9 @@
-# privit_school
-tawana privit school
+# مدرسه خصوصی تاوانا
+
+مدرسه خصوصی تاوانا
+
+<!-- home section -->
+
+home section
+
+(!('screenshots/home.png))
